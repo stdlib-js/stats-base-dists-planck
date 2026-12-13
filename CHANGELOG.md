@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-02)
+## Unreleased (2026-12-13)
 
 <section class="commits">
 
@@ -12,6 +12,21 @@
 
 <details>
 
+-   [`225e0ad`](https://github.com/stdlib-js/stdlib/commit/225e0ad637db61113f0a4c377b10f1d6fed5bc73) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mode` [(#17366)](https://github.com/stdlib-js/stdlib/pull/17366) _(by Razeen Shaheed)_
+-   [`4acf085`](https://github.com/stdlib-js/stdlib/commit/4acf085967e6496473f2d99eb5843550a98a457d) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/pmf` [(#17367)](https://github.com/stdlib-js/stdlib/pull/17367) _(by Razeen Shaheed)_
+-   [`57b57cb`](https://github.com/stdlib-js/stdlib/commit/57b57cbab3fdbb6e335e1aea8c10724f037a1a52) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/skewness` [(#17368)](https://github.com/stdlib-js/stdlib/pull/17368) _(by Razeen Shaheed)_
+-   [`c69f53f`](https://github.com/stdlib-js/stdlib/commit/c69f53fa564fed921ec7e19328e8396cb7ce7214) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/stdev` [(#17369)](https://github.com/stdlib-js/stdlib/pull/17369) _(by Razeen Shaheed)_
+-   [`6a06371`](https://github.com/stdlib-js/stdlib/commit/6a06371575c567ca2b216ad18026a2b4abae6320) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/variance` [(#17370)](https://github.com/stdlib-js/stdlib/pull/17370) _(by Razeen Shaheed)_
+-   [`7556f7d`](https://github.com/stdlib-js/stdlib/commit/7556f7d2d385e5b5de5050af31b818236bd545c8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/entropy` [(#17357)](https://github.com/stdlib-js/stdlib/pull/17357) _(by Razeen Shaheed)_
+-   [`9d371df`](https://github.com/stdlib-js/stdlib/commit/9d371dfdf51ea057b24676a8966b3df7403cf965) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/kurtosis` [(#17358)](https://github.com/stdlib-js/stdlib/pull/17358) _(by Razeen Shaheed)_
+-   [`a8c5ece`](https://github.com/stdlib-js/stdlib/commit/a8c5ece3013cc1c52570ae4be6f139b87c9e4bfc) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/cdf` [(#17356)](https://github.com/stdlib-js/stdlib/pull/17356) _(by Razeen Shaheed)_
+-   [`98374a2`](https://github.com/stdlib-js/stdlib/commit/98374a268d2bb5aeceafc2929642b0f8927c2205) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/logcdf` [(#17359)](https://github.com/stdlib-js/stdlib/pull/17359) _(by Razeen Shaheed)_
+-   [`4bc8914`](https://github.com/stdlib-js/stdlib/commit/4bc891409e73ba997afb0929b2b9c8316196f4a5) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/logpmf` [(#17360)](https://github.com/stdlib-js/stdlib/pull/17360) _(by Razeen Shaheed)_
+-   [`9007015`](https://github.com/stdlib-js/stdlib/commit/90070158dcbb4ab5b35296a3702c2bc5b62e3971) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/median` [(#17362)](https://github.com/stdlib-js/stdlib/pull/17362) _(by Razeen Shaheed)_
+-   [`2e4f775`](https://github.com/stdlib-js/stdlib/commit/2e4f77545e7009e8ed6e0e833acb5cc413328be8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mean` [(#17361)](https://github.com/stdlib-js/stdlib/pull/17361) _(by Razeen Shaheed)_
+-   [`a73fb76`](https://github.com/stdlib-js/stdlib/commit/a73fb7698126c7437ae9a27d944d857254cdc188) - **refactor:** use `constants/float64/nan` in `stats/base/dists/planck/mgf` [(#17363)](https://github.com/stdlib-js/stdlib/pull/17363) _(by Razeen Shaheed)_
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`e9f509b`](https://github.com/stdlib-js/stdlib/commit/e9f509be395472993c0b01f4784e3aa53ba05984) - **test:** migrate `stats/base/dists/planck/variance` to ULP-based assertions [(#15794)](https://github.com/stdlib-js/stdlib/pull/15794) _(by Athan Reines)_
 -   [`0c1845c`](https://github.com/stdlib-js/stdlib/commit/0c1845cb7edc3bc95b2fe274c7732e8cba867931) - **test:** migrate `stats/base/dists/planck/mean` to ULP-based assertions [(#15682)](https://github.com/stdlib-js/stdlib/pull/15682) _(by Devansh Patel)_
 -   [`51b97d8`](https://github.com/stdlib-js/stdlib/commit/51b97d8af0e4062a7f264a6978220bf0a225a4c1) - **test:** migrate `stats/base/dists/planck/cdf` to ULP-based assertions [(#15650)](https://github.com/stdlib-js/stdlib/pull/15650) _(by Athan Reines)_
@@ -48,12 +63,13 @@
 
 ### Contributors
 
-A total of 5 people contributed to this release. Thank you to the following contributors:
+A total of 6 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Devansh Patel
 -   Karan Anand
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   anee3
 
 </section>
